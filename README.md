@@ -1,6 +1,6 @@
 # Ligo 📞 — Downloads
 
-Softphone SIP nativo para macOS. Compatível com Apple Silicon (M1/M2/M3/M4) e Intel, macOS 14 ou mais novo.
+Softphone SIP nativo para macOS. Compatível com Apple Silicon (M1/M2/M3/M4/M5) e Intel, macOS 14 ou mais novo.
 
 ## Instalação
 
